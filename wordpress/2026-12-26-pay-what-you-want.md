@@ -111,9 +111,18 @@ The band that started me on this quest often add/remove things from they pay-wha
 
 ## Everything else
 
-A selection of other things that I have enjoyed and would definitely like to own on vinyl at some point.
+A selection of other things that I have enjoyed, including a lot of artists I own records by, and a few new discoveries.
 
 - [Lots of individual songs](https://penfriendrocks.bandcamp.com/) by Penfriend and Obey Robots
+- [TAPE/1/](https://thetwilightsad.bandcamp.com/album/tape-1) by The Twilight Sad
+- [STRIPPED BACK // DECEMBER 2024](https://thetwilightsad.bandcamp.com/album/stripped-back-december-2024) by The Twilight Sad
+- [Stripped Back](https://thetwilightsad.bandcamp.com/album/stripped-back) by The Twilight Sad
+- [Live 2023 EP 2](https://thetwilightsad.bandcamp.com/album/live-2023-ep-2) by The Twilight Sad
+- [Live 2023 EP 1](https://thetwilightsad.bandcamp.com/album/live-2023-ep-1) by The Twilight Sad
+- [Live 2022 EP 4](https://thetwilightsad.bandcamp.com/album/live-2022-ep-4) by The Twilight Sad
+- [Live 2022 EP 3](https://thetwilightsad.bandcamp.com/album/live-2022-ep-3) by The Twilight Sad
+- [Live 2022 EP 2](https://thetwilightsad.bandcamp.com/album/live-2022-ep-2) by The Twilight Sad
+- [Live 2022 EP](https://thetwilightsad.bandcamp.com/album/live-2022-ep) by The Twilight Sad
 - [IT WON/T BE LIKE THIS ALL THE TIME LIVE](https://thetwilightsad.bandcamp.com/album/it-won-t-be-like-this-all-the-time-live) by The Twilight Sad
 - [Oran Mor 2020](https://thetwilightsad.bandcamp.com/album/oran-mor-2020) by The Twilight Sad
 - [A Heaven for the Minerals, A Hell for Your Livestock](https://gumtakestooth.bandcamp.com/album/a-heaven-for-the-minerals-a-hell-for-your-livestock) by Gum Takes Tooth
