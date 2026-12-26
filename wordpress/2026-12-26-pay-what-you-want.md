@@ -67,6 +67,22 @@ Another favourite, who I have bought a few things from in 2026.
 - [How Much Land Does A Man Need? 7"](https://drunkensailorrecords.bandcamp.com/album/how-much-land-does-a-man-need-7) by Rations
 - [Three Tickle Guys 7"](https://drunkensailorrecords.bandcamp.com/album/three-tickle-guys-7) by Crow Bait
 
+## Static Shock Records
+
+A few more punk/hardcore classics:
+
+- [Who Needs The Peace Corps?](https://staticshockrecords.bandcamp.com/album/who-needs-the-peace-corps) by Total Con
+- [Subisci. Conformati. Rassegnati.](https://staticshockrecords.bandcamp.com/album/subisci-conformati-rassegnati) by Golpe
+- [15 Minute City](https://staticshockrecords.bandcamp.com/album/15-minute-city) by Hygiene
+- [Paisaje Interior](https://staticshockrecords.bandcamp.com/album/paisaje-interior) by Mundo Primitivo
+- [Demo](https://staticshockrecords.bandcamp.com/album/demo) by Strutter
+- [Perspex Flesh](https://staticshockrecords.bandcamp.com/album/perspex-flesh) by Perspex Flesh
+- [Violent Reaction](https://staticshockrecords.bandcamp.com/album/violent-reaction) by Violent Reaction
+- [Split 7"](https://staticshockrecords.bandcamp.com/album/split-7) by Sea Lions / Golden Grrrls
+- [Violent Future](https://staticshockrecords.bandcamp.com/album/violent-future) by Violent Future
+- [Town Centre EP](https://staticshockrecords.bandcamp.com/album/town-centre-ep) by Hygiene
+- [Here Are The Limits](https://staticshockrecords.bandcamp.com/album/here-are-the-limits) by The Shitty Limits
+
 ## Gizeh Records
 
 An old favourite that I own a fair few records from. A lot of this is quite old, but the last three in particular I still play a lot.
