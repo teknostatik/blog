@@ -27,6 +27,7 @@ This is my favourite record label right now, and I own a fair few of these on vi
 - [Burning up the Night](https://fupper.bandcamp.com/album/burning-up-the-night) by Fupper
 - [Red-1](https://acidliner.bandcamp.com/album/red-1) by Acidliner
 - [The Walled Garden](https://wrongspeedrecords.bandcamp.com/album/the-walled-garden) by Reigns
+- [Wrong Speed 2026](https://wrongspeedrecords.bandcamp.com/album/wrong-speed-2026) by Various Artists
 - [Wrong Speed 2025](https://wrongspeedrecords.bandcamp.com/album/wrong-speed-2025) by Various Artists
 - [Hey Zombie](https://heycolossus.bandcamp.com/album/hey-zombie) by Hey Colossus
 - [Wrong Speed 2024](https://wrongspeedrecords.bandcamp.com/album/wrong-speed-2024) by Various Artists
