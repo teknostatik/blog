@@ -109,11 +109,8 @@ The band that started me on this quest often add/remove things from they pay-wha
 - [Live At The Trocadero Philadelphia 1993](https://legendarypinkdots1.bandcamp.com/album/live-at-the-trocadero-philadelphia-1993) by Legendary Pink Dots
 - [40 ANGELS - THE ARCHIVE](https://legendarypinkdots1.bandcamp.com/album/40-angels-the-archive) by Legendary Pink Dots and Assorted Friends & Relations
 
-## Everything else
+## The Twilight Sad
 
-A selection of other things that I have enjoyed, including a lot of artists I own records by, and a few new discoveries.
-
-- [Lots of individual songs](https://penfriendrocks.bandcamp.com/) by Penfriend and Obey Robots
 - [TAPE/1/](https://thetwilightsad.bandcamp.com/album/tape-1) by The Twilight Sad
 - [STRIPPED BACK // DECEMBER 2024](https://thetwilightsad.bandcamp.com/album/stripped-back-december-2024) by The Twilight Sad
 - [Stripped Back](https://thetwilightsad.bandcamp.com/album/stripped-back) by The Twilight Sad
@@ -125,6 +122,12 @@ A selection of other things that I have enjoyed, including a lot of artists I ow
 - [Live 2022 EP](https://thetwilightsad.bandcamp.com/album/live-2022-ep) by The Twilight Sad
 - [IT WON/T BE LIKE THIS ALL THE TIME LIVE](https://thetwilightsad.bandcamp.com/album/it-won-t-be-like-this-all-the-time-live) by The Twilight Sad
 - [Oran Mor 2020](https://thetwilightsad.bandcamp.com/album/oran-mor-2020) by The Twilight Sad
+
+## Everything else
+
+A selection of other things that I have enjoyed, including a lot of artists I own records by, and a few new discoveries.
+
+- [Lots of individual songs](https://penfriendrocks.bandcamp.com/) by Penfriend and Obey Robots
 - [A Heaven for the Minerals, A Hell for Your Livestock](https://gumtakestooth.bandcamp.com/album/a-heaven-for-the-minerals-a-hell-for-your-livestock) by Gum Takes Tooth
 - [Silent Cenotaph](https://gumtakestooth.bandcamp.com/album/silent-cenotaph) by Gum Takes Tooth
 - [RRR](https://heycolossus.bandcamp.com/album/rrr) by Hey Colossus
